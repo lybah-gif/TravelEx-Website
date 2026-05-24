@@ -1658,9 +1658,7 @@ h1 em, h2 em, h3 em, .brand-text-cursive {
         height: 24px;
     }
 }
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(253,120,24,0.30);
-}
+
 .footer-social-icon:hover svg {
     transform: scale(1.15);
 }
